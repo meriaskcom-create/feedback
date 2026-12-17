@@ -1,18 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
-<title>Neinar Stack Tower - Day 1 Feedback</title>
-
+<title>Neinar Fruit Merge - Day 1 Feedback</title>
 <style>
-
-* {
-    box-sizing: border-box;
-}
-
+* { box-sizing: border-box; }
 body {
     margin: 0;
     background: #0b1026;
@@ -20,29 +13,14 @@ body {
     font-family: Arial, sans-serif;
     line-height: 1.7;
 }
-
 header {
     text-align: center;
     padding: 40px 20px;
-    background: linear-gradient(135deg,#312e81,#7c3aed);
+    background: linear-gradient(135deg, #312e81, #7c3aed);
 }
-
-header h1 {
-    margin: 0;
-    color: #fbbf24;
-}
-
-main {
-    max-width: 950px;
-    margin: auto;
-    padding: 20px;
-}
-
-h2 {
-    color: #22d3ee;
-    margin-top: 35px;
-}
-
+header h1 { margin: 0; color: #fbbf24; }
+main { max-width: 950px; margin: auto; padding: 20px; }
+h2 { color: #22d3ee; margin-top: 35px; }
 .card {
     background: #1b2545;
     border: 1px solid #38466b;
@@ -50,12 +28,7 @@ h2 {
     border-radius: 16px;
     margin-bottom: 20px;
 }
-
-h3 {
-    color: #fbbf24;
-    margin-top: 0;
-}
-
+h3 { color: #fbbf24; margin-top: 0; }
 textarea {
     width: 100%;
     min-height: 220px;
@@ -67,7 +40,6 @@ textarea {
     font: inherit;
     resize: vertical;
 }
-
 button {
     width: 100%;
     border: 0;
@@ -81,47 +53,26 @@ button {
     margin-top: 12px;
     transition: 0.2s;
 }
-
-button:hover {
-    background: #4f46e5;
-}
-
-button:active {
-    transform: scale(0.98);
-}
-
-button:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-}
-
-small {
-    color: #94a3b8;
-}
-
-.status {
-    color: #34d399;
-    font-weight: bold;
-}
-
-a {
-    color: #22d3ee;
-}
-
+button:hover { background: #4f46e5; }
+button:active { transform: scale(0.98); }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+small { color: #94a3b8; }
+.status { color: #34d399; font-weight: bold; }
+a { color: #22d3ee; }
 .notice {
     background: #182442;
     border-left: 4px solid #fbbf24;
     padding: 16px;
     border-radius: 8px;
 }
-
-label {
-    display: block;
-    margin-top: 12px;
-    font-size: 14px;
+label { display: block; margin-top: 12px; font-size: 14px; cursor: pointer; }
+input[type="checkbox"] {
+    accent-color: #22c55e;
+    width: 17px;
+    height: 17px;
+    vertical-align: middle;
     cursor: pointer;
 }
-
 .play-link {
     display: block;
     background: #059669;
@@ -133,415 +84,186 @@ label {
     font-weight: bold;
     margin: 20px 0;
 }
-
-footer {
-    text-align: center;
-    padding: 25px;
-    color: #94a3b8;
-    background: #080d1c;
+footer { text-align: center; padding: 25px; color: #94a3b8; background: #080d1c; }
+@media (max-width: 600px) {
+    main { padding: 12px; }
+    .card { padding: 16px; }
+    header h1 { font-size: 26px; }
 }
-
-@media(max-width:600px) {
-
-    main {
-        padding: 12px;
-    }
-
-    .card {
-        padding: 16px;
-    }
-
-    header h1 {
-        font-size: 26px;
-    }
-
-}
-
 </style>
 </head>
-
 <body>
-
 <header>
-
-<h1>NEINAR STACK TOWER</h1>
-
-<p>Closed Testing — Day 1</p>
-
-<h2>Installation & First Experience</h2>
-
-<p>13 Feedback Drafts</p>
-
+    <h1>NEINAR FRUIT MERGE</h1>
+    <p>Closed Testing — Day 1</p>
+    <h2>Installation &amp; First Experience</h2>
+    <p>13 Feedback Drafts</p>
 </header>
-
 <main>
-
-<div class="notice">
-These are suggested writing drafts, not verified tester
-experiences. Edit each draft to reflect your actual testing
-results before submitting private feedback.
-</div>
-
-<a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.heartshooter"
-target="_blank"
-rel="noopener noreferrer">
-
-Open Neinar Stack Tower on Google Play
-
-</a>
-
-<div id="feedback"></div>
-
+    <div class="notice">
+        Edit each draft to reflect your actual testing results before submitting private feedback.
+    </div>
+    <a class="play-link" id="play-link"
+       href="https://play.google.com/store/apps/details?id=com.neinar.fruitmerge"
+       target="_blank" rel="noopener noreferrer">
+        Open Neinar Fruit Merge on Google Play
+    </a>
+    <div id="feedback"></div>
 </main>
-
-<footer>
-
-Neinar Stack Tower | Closed Testing Day 1
-
-</footer>
-
+<footer>Neinar Fruit Merge | Closed Testing Day 1</footer>
 <script>
-
-const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.heartshooter";
-
+const playUrl = document.getElementById("play-link").href;
+const copyLabel = "Copy Feedback & Open Play Store";
 const groups = [
-
     {
-        name: "FIRST — Installation & First Impression",
-
+        name: "FIRST — English",
         drafts: [
-
-            `The installation process was simple, and the game opened without any problems. The home screen looks attractive and well organized.`,
-
-            `The purple color theme and colorful hearts make the game visually appealing. The overall design feels fresh and enjoyable.`,
-
-            `The app icon looks beautiful and matches the heart puzzle concept nicely. The splash screen also gives a good first impression.`,
-
-            `The main menu is easy to understand, and finding different game modes is quite simple. The interface feels user-friendly.`
-
+            "I installed the game from Google Play and opened it as soon as the download finished. It launched smoothly on my phone, and the home screen appeared quickly after the logo. The Play button was easy to spot, so I got into the first level right away. The whole experience felt simple from installation to the first few moves.",
+            "The home screen made a good first impression. I liked the colors, and the title and main buttons were easy to read on my phone. After installing the game, I could tell where to tap to start playing. The menu felt well arranged, and the transition from opening the app to entering the first level was smooth.",
+            "I understood how to play after trying a few moves in the opening level. It gave me enough time to get familiar with the controls, and I felt comfortable continuing once I finished it. The game also installed and opened smoothly on my phone. I liked being able to learn the basics by playing the first level myself.",
+            "I opened the game directly from the Play Store after installing it. The logo appeared, and the main menu loaded shortly afterward. I went straight into the first level and started playing within moments. Later, I opened the game again from its icon, and it took me back to the home screen smoothly. Both launches felt quick on my phone."
         ]
     },
-
     {
-        name: "SECOND — Graphics & Interface",
-
+        name: "SECOND — Hinglish",
         drafts: [
-
-            `I really liked the colorful backgrounds and heart designs. They give the game a pleasant and relaxing appearance.`,
-
-            `The buttons are easy to identify and comfortable to use. Navigation between different sections feels smooth.`,
-
-            `The home screen has a nice layout, but slightly larger text on some menu options would improve readability.`
-
+            "Maine Play Store se game install karke turant open kiya. Splash screen ke baad home screen jaldi aa gayi aur Play button saamne hi dikh gaya. Main seedha first level mein gaya aur kuch moves ke baad mujhe gameplay samajh aa gaya. Pehli baar ke liye poora experience smooth laga, aur first level ke baad maine agla level bhi try kiya.",
+            "Game pehli baar khola to mujhe home screen ke colors aur game ka logo achha laga. Text mere phone par clearly dikh raha tha aur Play button ka placement bhi sahi laga. First level kholne par visuals home screen jaise hi lage, isliye menu se gameplay tak sab connected feel hua. Pehli baar game try karne ka experience kaafi achha raha.",
+            "Install hone ke baad game ek hi tap mein open ho gaya. First level mein jaate hi maine controls try kiye aur game ne mere inputs par achha response diya. Kuch moves ke andar hi mujhe samajh aa gaya ki level kaise khelna hai. Opening level se mujhe controls ki aadat ho gayi aur aage khelna aasaan laga."
         ]
     },
-
     {
-        name: "THIRD — Design & Navigation",
-
+        name: "THIRD — Hindi",
         drafts: [
-
-            `The game has an attractive visual style. Adding smoother transitions between different screens could make the experience even better.`,
-
-            `The Adventure, Collection and Shop sections are organized nicely. I found it easy to explore the available features.`,
-
-            `The heart designs and purple interface look good together. The graphics give the game its own unique identity.`
-
+            "मैंने प्ले स्टोर से गेम इंस्टॉल किया और वहीं से उसे खोला। लोगो के बाद मुख्य स्क्रीन जल्दी आ गई। खेलने का बटन साफ दिखाई दिया, इसलिए मैं सीधे पहले लेवल पर पहुँच गया। शुरुआती चालें चलते ही मुझे समझ आ गया कि गेम कैसे खेलना है। पहली बार खेलने के लिए शुरुआत आसान और मज़ेदार लगी।",
+            "पहली बार गेम खोलने पर उसकी मुख्य स्क्रीन अच्छी लगी। रंग अच्छे दिख रहे थे और बटनों पर लिखे शब्द मेरे फोन पर आसानी से पढ़े जा रहे थे। खेलने का बटन सामने ही था, इसलिए पहले लेवल तक जल्दी पहुँच गया। शुरुआती लेवल में भी स्क्रीन साफ दिखी और मुझे खेल पर ध्यान देने में आसानी हुई।",
+            "गेम पहली बार प्ले स्टोर से खोलने पर आसानी से चल गया। थोड़ी देर खेलने के बाद मैंने ऐप बंद किया और फिर फोन पर उसके आइकन से दोबारा खोला। आइकन पहचानना आसान था और मुख्य स्क्रीन जल्दी आ गई। मैंने फिर से खेलना शुरू किया और दोनों बार गेम खोलने का अनुभव मेरे फोन पर अच्छा रहा।"
         ]
     },
-
     {
-        name: "FOURTH — User Experience & Suggestions",
-
+        name: "FOURTH — English & Hinglish",
         drafts: [
-
-            `The initial experience was enjoyable. A short interactive tutorial for new players would make getting started even easier.`,
-
-            `The interface looks clean and colorful. I would suggest adding a few more visual effects when selecting menu buttons.`,
-
-            `My first impression of the game was good. The design, colors and menu layout are appealing, and I am interested in exploring more levels and features.`
-
+            "I wanted to see how quickly I could get into a game after installing it. The home screen loaded smoothly, and the main Play button took me straight to the starting level. The level was easy to follow once I made my first move. I played through the opening section and felt ready to continue to the next level.",
+            "Game install karne ke baad mujhe sabse achha laga ki pehla level turant start ho gaya. Home screen par buttons apni jagah clearly dikh rahe the. Level mein kuch moves try karte hi mujhe game ka basic idea samajh aa gaya. Pehla level complete karke achha laga, aur maine dekhna chaha ki agla level kaise khela jaata hai.",
+            "I liked the first few minutes of playing. The app installed normally, the opening screen looked good, and I could start a level as soon as I reached the menu. The controls felt clear once I tried them, and the first level helped me get comfortable with the game. I ended up playing a little longer than I had planned."
         ]
     }
-
 ];
 
-
-// COPY FUNCTION
-
 async function copyFeedback(value) {
-
-    // Modern clipboard method
-
     if (navigator.clipboard && window.isSecureContext) {
-
         try {
-
             await navigator.clipboard.writeText(value);
-
             return true;
-
         } catch (error) {
-
             console.log("Trying fallback copy method.");
-
         }
-
     }
-
-    // Fallback clipboard method
 
     const temp = document.createElement("textarea");
-
     temp.value = value;
-
     temp.style.position = "fixed";
-
     temp.style.left = "-9999px";
-
     temp.style.top = "0";
-
     document.body.appendChild(temp);
-
     temp.focus();
-
     temp.select();
-
     temp.setSelectionRange(0, temp.value.length);
 
-    let copied = false;
-
     try {
-
-        copied = document.execCommand("copy");
-
+        return document.execCommand("copy");
     } catch (error) {
-
-        copied = false;
-
+        return false;
+    } finally {
+        temp.remove();
     }
-
-    temp.remove();
-
-    return copied;
-
 }
 
-
-// CREATE FEEDBACK CARDS
-
 const root = document.getElementById("feedback");
+let feedbackNumber = 0;
 
-groups.forEach((group, g) => {
-
+groups.forEach((group) => {
     const heading = document.createElement("h2");
-
     heading.textContent = group.name;
-
     root.appendChild(heading);
 
-    group.drafts.forEach((draft, i) => {
-
+    group.drafts.forEach((draft) => {
         const card = document.createElement("section");
-
         card.className = "card";
 
-
         const title = document.createElement("h3");
-
-        title.textContent = "Feedback " + (i + 1);
-
+        feedbackNumber += 1;
+        title.textContent = "Feedback " + feedbackNumber;
 
         const area = document.createElement("textarea");
-
-        area.value = draft.trim();
-
+        area.value = draft;
+        area.setAttribute("aria-label", title.textContent);
 
         const counter = document.createElement("small");
 
-
         const confirm = document.createElement("input");
-
         confirm.type = "checkbox";
-
+        confirm.defaultChecked = true;
 
         const label = document.createElement("label");
-
         label.append(
-
             confirm,
-
-            document.createTextNode(
-
-                " I confirm this feedback reflects my actual experience."
-
-            )
-
+            document.createTextNode(" I have reviewed the reminder to submit only my actual testing experience.")
         );
-
 
         const button = document.createElement("button");
-
         button.type = "button";
-
-        button.textContent = "Copy Feedback & Open Play Store";
-
+        button.textContent = copyLabel;
 
         const status = document.createElement("p");
-
         status.className = "status";
-
         status.setAttribute("aria-live", "polite");
 
-
         function update() {
-
             const value = area.value.trim();
-
-            const words = value
-                ? value.split(/\s+/).length
-                : 0;
-
+            const words = value ? value.split(/\s+/).length : 0;
             counter.textContent = words + " words";
-
             button.disabled = !value;
-
         }
 
-
         area.addEventListener("input", () => {
-
-            confirm.checked = false;
-
-            button.textContent =
-                "Copy Feedback & Open Play Store";
-
+            button.textContent = copyLabel;
             button.style.background = "#6366f1";
-
             status.textContent = "";
-
             update();
-
         });
-
-
-        confirm.addEventListener("change", update);
-
-
-        // COPY AND OPEN GOOGLE PLAY
 
         button.addEventListener("click", async () => {
-
-            const value = area.value.trim();
-
-            if (!value) {
-
-                status.style.color = "#f87171";
-
-                status.textContent =
-                    "Feedback is empty.";
-
-                return;
-
-            }
-
-
             if (!confirm.checked) {
-
                 status.style.color = "#fbbf24";
-
-                status.textContent =
-                    "Please confirm your actual testing experience.";
-
+                status.textContent = "Please review the testing feedback reminder.";
                 return;
-
             }
-
 
             button.disabled = true;
-
             button.textContent = "Copying...";
 
-
-            let copied = false;
-
-            try {
-
-                copied = await copyFeedback(value);
-
-            } catch (error) {
-
-                copied = false;
-
-            }
-
-
-            if (copied) {
-
-                button.textContent =
-                    "Copied Successfully ✓";
-
+            if (await copyFeedback(area.value.trim())) {
+                button.textContent = "Copied Successfully ✓";
                 button.style.background = "#16a34a";
-
                 status.style.color = "#34d399";
-
-                status.textContent =
-                    "Feedback copied. Opening Google Play...";
-
-
-                // Open Google Play in the same tab.
-                // This avoids popup blocking.
-
+                status.textContent = "Feedback copied. Opening Google Play...";
                 window.location.assign(playUrl);
-
             } else {
-
                 button.disabled = false;
-
-                button.textContent =
-                    "Copy Feedback & Open Play Store";
-
+                button.textContent = copyLabel;
                 status.style.color = "#f87171";
-
-                status.textContent =
-                    "Automatic copy failed. Please copy the selected text manually.";
-
+                status.textContent = "Automatic copy failed. Please copy the selected text manually.";
                 area.focus();
-
                 area.select();
-
             }
-
         });
 
-
-        card.append(
-
-            title,
-
-            area,
-
-            counter,
-
-            label,
-
-            button,
-
-            status
-
-        );
-
+        card.append(title, area, counter, label, button, status);
         root.appendChild(card);
-
         update();
-
     });
-
 });
-
 </script>
-
 </body>
 </html>

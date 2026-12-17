@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Neinar HabitFlow - Day 1 Feedback</title>
+<title>Neinar Water Reminder - Day 1 Feedback</title>
 
 <style>
 
@@ -14,7 +15,7 @@
 
 body {
     margin: 0;
-    background: #0b1026;
+    background: #071426;
     color: #f8fafc;
     font-family: Arial, sans-serif;
     line-height: 1.7;
@@ -23,12 +24,16 @@ body {
 header {
     text-align: center;
     padding: 40px 20px;
-    background: linear-gradient(135deg,#312e81,#7c3aed);
+    background: linear-gradient(135deg, #075985, #0284c7);
 }
 
 header h1 {
     margin: 0;
-    color: #fbbf24;
+    color: #e0f2fe;
+}
+
+header h2 {
+    color: #bae6fd;
 }
 
 main {
@@ -43,15 +48,16 @@ h2 {
 }
 
 .card {
-    background: #1b2545;
-    border: 1px solid #38466b;
+    background: #102b46;
+    border: 1px solid #24577a;
     padding: 22px;
     border-radius: 16px;
     margin-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
 }
 
 h3 {
-    color: #fbbf24;
+    color: #38bdf8;
     margin-top: 0;
 }
 
@@ -59,7 +65,7 @@ textarea {
     width: 100%;
     min-height: 220px;
     padding: 16px;
-    background: #101831;
+    background: #081e35;
     color: #f8fafc;
     border: 1px solid #64748b;
     border-radius: 10px;
@@ -67,12 +73,16 @@ textarea {
     resize: vertical;
 }
 
+textarea:focus {
+    outline: 2px solid #38bdf8;
+}
+
 button {
     width: 100%;
     border: 0;
     border-radius: 10px;
     padding: 15px;
-    background: #6366f1;
+    background: #0284c7;
     color: white;
     font-size: 16px;
     font-weight: bold;
@@ -82,7 +92,7 @@ button {
 }
 
 button:hover {
-    background: #4f46e5;
+    background: #0369a1;
 }
 
 button:active {
@@ -108,8 +118,8 @@ a {
 }
 
 .notice {
-    background: #182442;
-    border-left: 4px solid #fbbf24;
+    background: #102b46;
+    border-left: 4px solid #38bdf8;
     padding: 16px;
     border-radius: 8px;
 }
@@ -141,11 +151,15 @@ input[type="checkbox"] {
     margin: 20px 0;
 }
 
+.play-link:hover {
+    background: #047857;
+}
+
 footer {
     text-align: center;
     padding: 25px;
     color: #94a3b8;
-    background: #080d1c;
+    background: #050d1a;
 }
 
 @media(max-width:600px) {
@@ -162,6 +176,10 @@ footer {
         font-size: 26px;
     }
 
+    textarea {
+        min-height: 260px;
+    }
+
 }
 
 </style>
@@ -171,30 +189,36 @@ footer {
 
 <header>
 
-<h1>NEINAR HABITFLOW</h1>
+<h1>💧 NEINAR WATER REMINDER</h1>
 
 <p>Closed Testing — Day 1</p>
 
-<h2>UI, Graphics & First Impression</h2>
+<h2>Installation & First Impression</h2>
 
-<p>13 Feedback Drafts</p>
+<p>13 Feedback Drafts | First Impression & UI/UX</p>
 
 </header>
 
 <main>
 
 <div class="notice">
+
+<strong>Important Testing Reminder</strong>
+
+<p>
 These are suggested writing drafts, not verified tester
 experiences. Edit each draft to reflect your actual testing
 results before submitting private feedback.
+</p>
+
 </div>
 
 <a class="play-link"
-href="https://play.google.com/store/apps/details?id=com.neinar.habitflow"
+href="https://play.google.com/store/apps/details?id=com.neinar.waterreminder"
 target="_blank"
 rel="noopener noreferrer">
 
-Open Neinar HabitFlow on Google Play
+Open Neinar Water Reminder on Google Play
 
 </a>
 
@@ -204,30 +228,32 @@ Open Neinar HabitFlow on Google Play
 
 <footer>
 
-Neinar HabitFlow | Closed Testing Day 1
+Neinar Water Reminder | Closed Testing Day 1
+
+<p>Developed by MERIASK</p>
 
 </footer>
 
 <script>
 
 const playUrl =
-"https://play.google.com/store/apps/details?id=com.neinar.habitflow";
+"https://play.google.com/store/apps/details?id=com.neinar.waterreminder";
 
 const groups = [
 
 {
 
-name: "FIRST — English",
+name: "FIRST — Installation & First Impression",
 
 drafts: [
 
-`Neinar HabitFlow has a beautiful and professional interface that creates a positive first impression. The green color combination looks refreshing, and the dashboard is thoughtfully organized. The attractive graphics and modern icons complement the purpose of the application. The overall design creates a welcoming environment for building healthy habits and managing daily activities.`,
+`The installation process was smooth, and the application opened without any difficulty. The ocean blue theme looks refreshing and gives the app a professional appearance. The dashboard is beautifully organized, making hydration information easy to understand. I particularly liked the clean icons and simple navigation. The overall interface feels modern, attractive, and suitable for everyday hydration tracking.`,
 
-`The visual design of Neinar HabitFlow is impressive and engaging. The combination of colorful illustrations, rounded cards, and attractive buttons gives the application a premium appearance. The dashboard layout makes the different features easy to identify. The overall presentation feels modern, organized, and suitable for people who want to improve their daily routines.`,
+`Neinar Water Reminder makes a very good first impression with its attractive design and well-organized interface. The dashboard displays important hydration information clearly without making the screen feel crowded. The colors are pleasant, and the buttons are easy to locate. I appreciate the simplicity of the navigation and the thoughtful arrangement of features throughout the application.`,
 
-`Neinar HabitFlow offers an attractive and user-friendly interface with a refreshing visual theme. The onboarding design provides a welcoming introduction to the application. The typography, icons, and color combinations work beautifully together. The dashboard presents important information in an organized manner, making the application appealing for everyday habit tracking and personal development.`,
+`The application has a beautiful and refreshing visual design that perfectly matches its hydration tracking purpose. The installation was straightforward, and exploring the dashboard was an enjoyable experience. The typography, icons, and color combinations work nicely together. I especially appreciate how easily a new user can understand the interface without needing complicated instructions or additional guidance.`,
 
-`The application has a clean and professional design with excellent attention to visual details. The green theme creates a calm and motivating atmosphere, while the colorful graphics make the interface more engaging. The arrangement of different sections is thoughtful and practical. Neinar HabitFlow has a distinctive appearance that makes personal organization feel more enjoyable.`
+`I really liked the professional appearance of Neinar Water Reminder. The dashboard provides a clear overview of hydration goals, and the visual progress indicators are attractive and easy to understand. The navigation feels intuitive, while the overall layout remains clean and comfortable. The application creates a positive first impression and makes daily hydration tracking feel more interesting.`
 
 ]
 
@@ -235,15 +261,15 @@ drafts: [
 
 {
 
-name: "SECOND — English",
+name: "SECOND — Dashboard & Visual Design",
 
 drafts: [
 
-`Neinar HabitFlow features a modern dashboard with attractive progress indicators and beautifully designed cards. The visual separation between habits, routines, goals, and wellness tools makes the interface easy to understand. The combination of illustrations and practical information is well balanced. The overall design feels suitable for a productive and motivating daily experience.`,
+`The first thing I noticed was the beautiful ocean blue color scheme and modern dashboard design. The application is visually appealing without including unnecessary distractions. Important buttons are positioned conveniently, and the different sections are easy to explore. The interface feels thoughtfully designed, making it a pleasant application for people who want to develop better hydration habits.`,
 
-`The graphical presentation of Neinar HabitFlow is particularly appealing. The illustrations, decorative elements, and colorful icons give the application a unique personality. The interface avoids an unnecessarily complicated appearance and presents its features through organized sections. The thoughtful visual design makes the concept of developing positive habits feel more interesting and rewarding.`,
+`Neinar Water Reminder offers a welcoming and user-friendly interface. The initial installation and opening experience were convenient, and the dashboard immediately presented useful information. I liked the attractive hydration graphics and readable text. The design maintains a good balance between simplicity and functionality, making the application comfortable to explore even for someone using a hydration tracker for the first time.`,
 
-`Neinar HabitFlow has an excellent combination of attractive graphics and practical interface design. The dashboard brings together important productivity features without making the screen look overcrowded. The green and white color combination creates a pleasant visual experience. The application has a polished appearance that encourages users to explore its different personal growth tools.`
+`The application looks polished and professionally designed. Its dashboard layout makes daily hydration information easy to access, while the refreshing colors create a pleasant visual experience. I particularly liked the arrangement of cards, buttons, and progress indicators. The interface is straightforward and does not feel unnecessarily complicated. Overall, the application provides a very encouraging first impression.`
 
 ]
 
@@ -251,15 +277,15 @@ drafts: [
 
 {
 
-name: "THIRD — English",
+name: "THIRD — Navigation & UI/UX",
 
 drafts: [
 
-`The light and dark theme options are valuable additions to the design of Neinar HabitFlow. The modern cards, colorful icons, and consistent typography contribute to an attractive interface. The visual organization of the application reflects its focus on productivity and personal wellness. The overall appearance is professional, refreshing, and appropriate for regular daily use.`,
+`I appreciate the attention given to the visual details in Neinar Water Reminder. The icons are attractive, the text is readable, and the dashboard has a balanced layout. Moving between different sections feels natural and convenient. The ocean-inspired design makes the application stand out, while its simple interface encourages users to explore the available hydration features.`,
 
-`Neinar HabitFlow creates a motivating first impression through its attractive personal growth theme. The progress graphics, habit icons, and achievement illustrations add character to the interface. The dashboard design presents different tools in a visually appealing way. The application successfully combines the appearance of a productivity planner with an engaging and rewarding visual experience.`,
+`The application provides an impressive combination of modern design and practical usability. The main dashboard is clearly structured, allowing users to quickly understand the available hydration options. I liked the consistent colors and attractive visual elements across the screens. The interface feels comfortable and welcoming, making the overall first-day experience positive and enjoyable.`,
 
-`The interface of Neinar HabitFlow looks thoughtfully designed for people interested in improving their lifestyle. The attractive color palette and modern graphical elements create a pleasant atmosphere. The layout gives appropriate importance to habits, goals, and routines. The overall presentation is visually consistent and makes the application feel like a comprehensive personal productivity companion.`
+`Neinar Water Reminder has a clean and attractive interface that makes hydration tracking feel approachable. The dashboard design is particularly impressive because important information is presented in an organized manner. The buttons and icons are easy to recognize, and the color scheme is visually pleasing. I appreciate the effort put into creating a simple yet professional user experience.`
 
 ]
 
@@ -267,15 +293,15 @@ drafts: [
 
 {
 
-name: "FOURTH — English",
+name: "FOURTH — Overall User Experience",
 
 drafts: [
 
-`Neinar HabitFlow stands out through its colorful and engaging design. The attractive icons and progress indicators provide a refreshing alternative to plain habit tracking interfaces. The dashboard has a clear visual structure, and the different sections complement each other nicely. The overall design communicates motivation, consistency, and personal growth in an appealing manner.`,
+`The initial experience with this application was very pleasant. Its refreshing blue theme, modern graphics, and neatly arranged dashboard create an attractive appearance. The navigation system is easy to understand, and the main features are conveniently accessible. I especially liked the simplicity of the design, which makes the application suitable for users who prefer straightforward daily wellness tools.`,
 
-`The premium visual style of Neinar HabitFlow is one of its most attractive qualities. The combination of green backgrounds, polished illustrations, and modern interface elements creates a distinctive identity. The organization of the dashboard reflects the application's productivity purpose. Its welcoming appearance makes habit building and daily planning feel like enjoyable activities.`,
+`The overall presentation of Neinar Water Reminder is impressive. The application uses attractive colors, clear typography, and well-designed visual indicators to create a comfortable interface. Exploring the dashboard and different sections feels easy and enjoyable. I particularly appreciate the consistent design throughout the application, which gives it a polished appearance and makes hydration tracking more engaging.`,
 
-`Neinar HabitFlow presents a beautiful combination of creativity, productivity, and personal wellness. The interface features attractive graphics, organized cards, and a consistent color theme that suits the application perfectly. The visual presentation of habits, routines, and progress information is particularly appealing. Overall, the design provides a positive and motivating introduction to the application.`
+`Neinar Water Reminder delivers a positive first impression through its beautiful interface and thoughtful dashboard organization. The installation experience was convenient, and the application was easy to explore. The hydration graphics, readable information, and modern design elements complement each other nicely. I liked how the interface focuses on essential features while maintaining an attractive and professional appearance.`
 
 ]
 
@@ -351,7 +377,7 @@ const root = document.getElementById("feedback");
 
 let feedbackNumber = 0;
 
-groups.forEach((group, g) => {
+groups.forEach((group) => {
 
     const heading = document.createElement("h2");
 
@@ -359,7 +385,7 @@ groups.forEach((group, g) => {
 
     root.appendChild(heading);
 
-    group.drafts.forEach((draft, i) => {
+    group.drafts.forEach((draft) => {
 
         feedbackNumber++;
 
@@ -368,15 +394,26 @@ groups.forEach((group, g) => {
         card.className = "card";
 
 
+        // FEEDBACK TITLE
+
         const title = document.createElement("h3");
 
         title.textContent = "Feedback " + feedbackNumber;
 
 
+        // EDITABLE FEEDBACK
+
         const area = document.createElement("textarea");
 
         area.value = draft.trim();
 
+        area.setAttribute(
+            "aria-label",
+            "Feedback " + feedbackNumber
+        );
+
+
+        // WORD COUNTER
 
         const counter = document.createElement("small");
 
@@ -400,19 +437,24 @@ groups.forEach((group, g) => {
 
             document.createTextNode(
 
-                " I confirm that this feedback reflects my actual testing experience."
+                " I confirm that this feedback accurately reflects my actual testing experience."
 
             )
 
         );
 
 
+        // COPY BUTTON
+
         const button = document.createElement("button");
 
         button.type = "button";
 
-        button.textContent = "Copy Feedback & Open Play Store";
+        button.textContent =
+            "Copy Feedback & Open Play Store";
 
+
+        // STATUS MESSAGE
 
         const status = document.createElement("p");
 
@@ -420,6 +462,8 @@ groups.forEach((group, g) => {
 
         status.setAttribute("aria-live", "polite");
 
+
+        // UPDATE WORD COUNTER
 
         function update() {
 
@@ -431,21 +475,33 @@ groups.forEach((group, g) => {
 
             counter.textContent = words + " words";
 
+            if (words >= 50 && words <= 75) {
+
+                counter.style.color = "#34d399";
+
+            } else {
+
+                counter.style.color = "#fbbf24";
+
+            }
+
             button.disabled = !value || !confirm.checked;
 
         }
 
 
+        // UPDATE AFTER EDITING
+
         area.addEventListener("input", () => {
+
+            confirm.checked = false;
 
             button.textContent =
                 "Copy Feedback & Open Play Store";
 
-            button.style.background = "#6366f1";
+            button.style.background = "#0284c7";
 
             status.textContent = "";
-
-            confirm.checked = false;
 
             update();
 
@@ -569,3 +625,5 @@ groups.forEach((group, g) => {
 
 </body>
 </html>
+
+

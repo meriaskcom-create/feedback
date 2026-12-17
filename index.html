@@ -4,55 +4,174 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>Neinar Stack Tower - Day 1 Feedback</title>
+
 <style>
-*{box-sizing:border-box}
-body{
-margin:0;background:#0b1026;color:#f8fafc;
-font-family:Arial,sans-serif;line-height:1.7
+
+* {
+    box-sizing: border-box;
 }
-header{
-text-align:center;padding:40px 20px;
-background:linear-gradient(135deg,#312e81,#7c3aed);
+
+body {
+    margin: 0;
+    background: #0b1026;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
 }
-header h1{margin:0;color:#fbbf24}
-main{max-width:950px;margin:auto;padding:20px}
-h2{color:#22d3ee;margin-top:35px}
-.card{
-background:#1b2545;border:1px solid #38466b;
-padding:22px;border-radius:16px;margin-bottom:20px
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg,#312e81,#7c3aed);
 }
-h3{color:#fbbf24;margin-top:0}
-textarea{
-width:100%;min-height:270px;padding:16px;
-background:#101831;color:#f8fafc;
-border:1px solid #64748b;border-radius:10px;
-font:inherit;resize:vertical
+
+header h1 {
+    margin: 0;
+    color: #fbbf24;
 }
-button{
-width:100%;border:0;border-radius:10px;
-padding:14px;background:#6366f1;color:white;
-font-size:16px;font-weight:bold;cursor:pointer;
-margin-top:12px
+
+main {
+    max-width: 950px;
+    margin: auto;
+    padding: 20px;
 }
-button:hover{background:#4f46e5}
-button:disabled{opacity:.5;cursor:not-allowed}
-small{color:#94a3b8}
-.status{color:#34d399}
-a{color:#22d3ee}
-.notice{
-background:#182442;border-left:4px solid #fbbf24;
-padding:16px;border-radius:8px
+
+h2 {
+    color: #22d3ee;
+    margin-top: 35px;
 }
-label{display:block;margin-top:10px;font-size:14px}
+
+.card {
+    background: #1b2545;
+    border: 1px solid #38466b;
+    padding: 22px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #fbbf24;
+    margin-top: 0;
+}
+
+textarea {
+    width: 100%;
+    min-height: 220px;
+    padding: 16px;
+    background: #101831;
+    color: #f8fafc;
+    border: 1px solid #64748b;
+    border-radius: 10px;
+    font: inherit;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    border: 0;
+    border-radius: 10px;
+    padding: 15px;
+    background: #6366f1;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #4f46e5;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+small {
+    color: #94a3b8;
+}
+
+.status {
+    color: #34d399;
+    font-weight: bold;
+}
+
+a {
+    color: #22d3ee;
+}
+
+.notice {
+    background: #182442;
+    border-left: 4px solid #fbbf24;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.play-link {
+    display: block;
+    background: #059669;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    background: #080d1c;
+}
+
+@media(max-width:600px) {
+
+    main {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+}
+
 </style>
 </head>
+
 <body>
 
 <header>
+
 <h1>NEINAR STACK TOWER</h1>
+
 <p>Closed Testing — Day 1</p>
+
 <h2>Installation & First Experience</h2>
+
+<p>13 Feedback Drafts</p>
+
 </header>
 
 <main>
@@ -63,14 +182,24 @@ experiences. Edit each draft to reflect your actual testing
 results before submitting private feedback.
 </div>
 
-<p>
-<a href="https://play.google.com/store/apps/details?id=com.neinar.stacktower"
-target="_blank" rel="noopener">Open Neinar Stack Tower</a>
-</p>
+<a class="play-link"
+href="https://play.google.com/store/apps/details?id=com.neinar.stacktower"
+target="_blank"
+rel="noopener noreferrer">
+
+Open Neinar Stack Tower on Google Play
+
+</a>
 
 <div id="feedback"></div>
 
 </main>
+
+<footer>
+
+Neinar Stack Tower | Closed Testing Day 1
+
+</footer>
 
 <script>
 
@@ -80,196 +209,347 @@ const playUrl =
 const groups = [
 
 {
-name:"FIRST — English",
-drafts:[
 
-`
-The colorful tower theme gives this game a cheerful personality. I like the idea of combining a simple stacking challenge with different worlds and game modes. A short introduction to the controls would complement the visual design nicely. The first launch, loading screen and menu responsiveness are the main things I would consider when evaluating the experience.
+name: "FIRST — English",
 
+drafts: [
 
-`,
+`The colorful tower theme gives this game a cheerful personality. I like the idea of combining a simple stacking challenge with different worlds and game modes. A short introduction to the controls would complement the visual design nicely. The first launch, loading screen and menu responsiveness are the main things I would consider when evaluating the experience.`,
 
-`
-The concept is easy to appreciate because it focuses on timing rather than complicated controls. The tower artwork has a playful style, and the variety of modes makes the game sound interesting. A straightforward home menu and quick access to the Play button would be especially useful for new players. These are the areas worth checking during the first session.
-`,
+`The concept is easy to appreciate because it focuses on timing rather than complicated controls. The tower artwork has a playful style, and the variety of modes makes the game sound interesting. A straightforward home menu and quick access to the Play button would be especially useful for new players. These are the areas worth checking during the first session.`,
 
-`
+`Neinar Stack Tower has an appealing visual theme and a promising approach to casual puzzle gameplay. The combination of colorful blocks, personal records and unlockable environments is a nice idea. For the initial experience, I would prioritize a smooth installation, a readable home screen, consistent navigation and responsive buttons. These details can make a good concept even more enjoyable.`,
 
-Neinar Stack Tower has an appealing visual theme and a promising approach to casual puzzle gameplay. The combination of colorful blocks, personal records and unlockable environments is a nice idea. For the initial experience, I would prioritize a smooth installation, a readable home screen, consistent navigation and responsive buttons. These details can make a good concept even more enjoyable.
-`,
+`The tower building idea is fun and easy to understand. I like the colorful presentation and the choice of different gameplay modes. A simple opening screen and clearly labeled buttons would suit this style of game very well. Quick loading and an easy way to start the first round are also important for a positive first impression.`
 
-`
+]
 
-The tower building idea is fun and easy to understand. I like the colorful presentation and the choice of different gameplay modes. A simple opening screen and clearly labeled buttons would suit this style of game very well. Quick loading and an easy way to start the first round are also important for a positive first impression.
-`
-
-]},
+},
 
 {
-name:"SECOND — Hinglish",
-drafts:[
 
-`
+name: "SECOND — Hinglish",
 
-Game ka colorful tower theme kaafi attractive lagta hai. Blocks ko timing ke saath stack karne ka idea simple aur interesting hai. Different modes aur backgrounds ka concept bhi achha hai. First time player ke liye installation, loading screen aur Play button ka experience important rahega. Menu simple ho aur buttons jaldi respond karein to game aur enjoyable ban sakta hai.
-`,
+drafts: [
 
-`
+`Game ka colorful tower theme kaafi attractive lagta hai. Blocks ko timing ke saath stack karne ka idea simple aur interesting hai. Different modes aur backgrounds ka concept bhi achha hai. First time player ke liye installation, loading screen aur Play button ka experience important rahega. Menu simple ho aur buttons jaldi respond karein to game aur enjoyable ban sakta hai.`,
 
-Neinar Stack Tower ka basic concept mujhe kaafi interesting lagta hai. Tower build karna aur apna score improve karna ek achha challenge hai. Colorful graphics is idea ke saath suit karte hain. Starting mein splash screen, home menu aur game ke instructions par focus hona chahiye. Easy navigation aur responsive buttons se naye players ko game samajhne mein help milegi.
-`,
+`Neinar Stack Tower ka basic concept mujhe kaafi interesting lagta hai. Tower build karna aur apna score improve karna ek achha challenge hai. Colorful graphics is idea ke saath suit karte hain. Starting mein splash screen, home menu aur game ke instructions par focus hona chahiye. Easy navigation aur responsive buttons se naye players ko game samajhne mein help milegi.`,
 
-`
+`Game ka idea casual gaming ke liye achha hai. Ismein colorful blocks aur alag alag modes ka combination interesting lagta hai. Mujhe simple controls wale puzzle games ka concept pasand hai. First experience mein installation se lekar game start karne tak ka flow important hai. Loading aur menu navigation ko smooth rakhna is game ke liye useful rahega.`
 
-Game ka idea casual gaming ke liye achha hai. Ismein colorful blocks aur alag alag modes ka combination interesting lagta hai. Mujhe simple controls wale puzzle games ka concept pasand hai. First experience mein installation se lekar game start karne tak ka flow important hai. Loading aur menu navigation ko smooth rakhna is game ke liye useful rahega.
-`
+]
 
-]},
+},
 
 {
-name:"THIRD — Hindi",
-drafts:[
 
-`
+name: "THIRD — Hindi",
 
-रंगीन ब्लॉक जोड़कर ऊँचा टावर बनाने का विचार काफी आकर्षक है। सही समय पर ब्लॉक रखने की चुनौती इस गेम को दिलचस्प बनाती है। अलग-अलग गेम मोड भी अच्छी विशेषता हैं। नए खिलाड़ियों के लिए गेम की शुरुआती स्क्रीन, सरल मेनू और स्पष्ट निर्देश महत्वपूर्ण हैं। तेज लोडिंग और बटन की अच्छी प्रतिक्रिया शुरुआती अनुभव को बेहतर बना सकती है।
-`,
+drafts: [
 
-`
-इस गेम का टावर बनाने वाला विचार सरल और मनोरंजक है। रंगों का संयोजन और अलग-अलग वातावरण का विचार भी अच्छा लगता है। पहली बार खेलने वाले व्यक्ति के लिए मुख्य स्क्रीन से गेम शुरू करना आसान होना चाहिए। इंस्टॉलेशन, लोडिंग समय और मेनू के विकल्पों की जाँच शुरुआती अनुभव का आकलन करने में उपयोगी रहेगी।
-`,
+`रंगीन ब्लॉक जोड़कर ऊँचा टावर बनाने का विचार काफी आकर्षक है। सही समय पर ब्लॉक रखने की चुनौती इस गेम को दिलचस्प बनाती है। अलग-अलग गेम मोड भी अच्छी विशेषता हैं। नए खिलाड़ियों के लिए गेम की शुरुआती स्क्रीन, सरल मेनू और स्पष्ट निर्देश महत्वपूर्ण हैं। तेज लोडिंग और बटन की अच्छी प्रतिक्रिया शुरुआती अनुभव को बेहतर बना सकती है।`,
 
-`
-Neinar Stack Tower का डिजाइन एक दिलचस्प पहेली गेम की पहचान बनाता है। रंगीन ब्लॉक और अपने पुराने स्कोर को बेहतर करने का विचार पसंद आता है। गेम के शुरुआती अनुभव में स्पष्ट बटन और आसानी से समझ आने वाले निर्देश खास महत्व रखते हैं। सरल नेविगेशन और जल्दी गेम शुरू करने की सुविधा इस विचार को और बेहतर बना सकती है।
+`इस गेम का टावर बनाने वाला विचार सरल और मनोरंजक है। रंगों का संयोजन और अलग-अलग वातावरण का विचार भी अच्छा लगता है। पहली बार खेलने वाले व्यक्ति के लिए मुख्य स्क्रीन से गेम शुरू करना आसान होना चाहिए। इंस्टॉलेशन, लोडिंग समय और मेनू के विकल्पों की जाँच शुरुआती अनुभव का आकलन करने में उपयोगी रहेगी।`,
 
-`
+`Neinar Stack Tower का डिजाइन एक दिलचस्प पहेली गेम की पहचान बनाता है। रंगीन ब्लॉक और अपने पुराने स्कोर को बेहतर करने का विचार पसंद आता है। गेम के शुरुआती अनुभव में स्पष्ट बटन और आसानी से समझ आने वाले निर्देश खास महत्व रखते हैं। सरल नेविगेशन और जल्दी गेम शुरू करने की सुविधा इस विचार को और बेहतर बना सकती है।`
 
-]},
+]
+
+},
 
 {
-name:"FOURTH — English & Hinglish",
-drafts:[
 
-`
-The colorful blocks and tower theme are a nice combination. The game concept looks suitable for quick casual sessions, and the different modes offer an interesting variety of challenges. I would especially value a clear home screen, simple navigation and responsive controls. A smooth first launch and understandable instructions would help new players enjoy the game.
+name: "FOURTH — English & Hinglish",
 
-`,
+drafts: [
 
-`
-Tower stacking ka concept simple hai aur colorful design iske saath kaafi achha suit karta hai. Different modes ki wajah se gameplay mein variety ka idea bhi interesting hai. First time game open karne wale players ke liye clear menu aur easy Play button important hain. Loading speed aur buttons ki response bhi first impression ko better bana sakti hai.
+`The colorful blocks and tower theme are a nice combination. The game concept looks suitable for quick casual sessions, and the different modes offer an interesting variety of challenges. I would especially value a clear home screen, simple navigation and responsive controls. A smooth first launch and understandable instructions would help new players enjoy the game.`,
 
-`,
+`Tower stacking ka concept simple hai aur colorful design iske saath kaafi achha suit karta hai. Different modes ki wajah se gameplay mein variety ka idea bhi interesting hai. First time game open karne wale players ke liye clear menu aur easy Play button important hain. Loading speed aur buttons ki response bhi first impression ko better bana sakti hai.`,
 
-`
+`The game has a pleasant visual direction and an interesting timing based puzzle concept. I appreciate the idea of building higher towers and unlocking new styles over time. For a first experience, the most important details are installation, launch speed, readable menus and easy controls. A clear introduction to the stacking mechanic would be a welcome addition.`
 
-The game has a pleasant visual direction and an interesting timing based puzzle concept. I appreciate the idea of building higher towers and unlocking new styles over time. For a first experience, the most important details are installation, launch speed, readable menus and easy controls. A clear introduction to the stacking mechanic would be a welcome addition.
+]
 
+}
 
-`
-
-]}
 ];
 
-const root=document.getElementById("feedback");
 
-groups.forEach((group,g)=>{
+// COPY FUNCTION
 
-const heading=document.createElement("h2");
-heading.textContent=group.name;
-root.appendChild(heading);
+async function copyFeedback(value) {
 
-group.drafts.forEach((draft,i)=>{
+    // Modern clipboard method
 
-const card=document.createElement("section");
-card.className="card";
+    if (navigator.clipboard && window.isSecureContext) {
 
-const title=document.createElement("h3");
-title.textContent="Feedback "+(i+1);
+        try {
 
-const area=document.createElement("textarea");
-area.value=draft;
+            await navigator.clipboard.writeText(value);
 
-const counter=document.createElement("small");
+            return true;
 
-const confirm=document.createElement("input");
-confirm.type="checkbox";
+        } catch (error) {
 
-const label=document.createElement("label");
-label.append(confirm,document.createTextNode(
-" I have edited this draft to match my actual testing experience."
-));
+            console.log("Trying fallback copy method.");
 
-const button=document.createElement("button");
-button.textContent="Copy Feedback & Open Play Store";
-button.disabled=true;
+        }
 
-const status=document.createElement("p");
-status.className="status";
+    }
 
-function update(){
-const value=area.value.trim();
-const words=value?value.split(/\s+/).length:0;
-counter.textContent=words+" words";
-button.disabled=!confirm.checked ||
-!value || /\[[^\]]*\]/.test(value);
+    // Fallback clipboard method
+
+    const temp = document.createElement("textarea");
+
+    temp.value = value;
+
+    temp.style.position = "fixed";
+
+    temp.style.left = "-9999px";
+
+    temp.style.top = "0";
+
+    document.body.appendChild(temp);
+
+    temp.focus();
+
+    temp.select();
+
+    temp.setSelectionRange(0, temp.value.length);
+
+    let copied = false;
+
+    try {
+
+        copied = document.execCommand("copy");
+
+    } catch (error) {
+
+        copied = false;
+
+    }
+
+    temp.remove();
+
+    return copied;
+
 }
 
-area.addEventListener("input",()=>{
-confirm.checked=false;
-update();
-});
 
-confirm.addEventListener("change",update);
+// CREATE FEEDBACK CARDS
 
-button.addEventListener("click",async()=>{
+const root = document.getElementById("feedback");
 
-const value=area.value.trim();
+groups.forEach((group, g) => {
 
-if(!confirm.checked || /\[[^\]]*\]/.test(value)){
-status.textContent="Please complete and verify your feedback.";
-return;
-}
+    const heading = document.createElement("h2");
 
-const tab=window.open("about:blank","_blank");
+    heading.textContent = group.name;
 
-if(tab)tab.opener=null;
+    root.appendChild(heading);
 
-let copied=false;
+    group.drafts.forEach((draft, i) => {
 
-try{
-await navigator.clipboard.writeText(value);
-copied=true;
-}catch(e){
-area.select();
-try{
-copied=document.execCommand("copy");
-}catch(error){}
-}
+        const card = document.createElement("section");
 
-if(copied){
-button.textContent="Copied Successfully ✓";
-status.textContent="Feedback copied. Paste it in Private Feedback.";
+        card.className = "card";
 
-if(tab){
-tab.location.href=playUrl;
-}else{
-window.location.href=playUrl;
-}
 
-}else{
-if(tab)tab.close();
-status.textContent="Copy manually using Ctrl+C.";
-}
+        const title = document.createElement("h3");
 
-});
+        title.textContent = "Feedback " + (i + 1);
 
-card.append(title,area,counter,label,button,status);
-root.appendChild(card);
-update();
 
-});
+        const area = document.createElement("textarea");
+
+        area.value = draft.trim();
+
+
+        const counter = document.createElement("small");
+
+
+        const confirm = document.createElement("input");
+
+        confirm.type = "checkbox";
+
+
+        const label = document.createElement("label");
+
+        label.append(
+
+            confirm,
+
+            document.createTextNode(
+
+                " I confirm this feedback reflects my actual experience."
+
+            )
+
+        );
+
+
+        const button = document.createElement("button");
+
+        button.type = "button";
+
+        button.textContent = "Copy Feedback & Open Play Store";
+
+
+        const status = document.createElement("p");
+
+        status.className = "status";
+
+        status.setAttribute("aria-live", "polite");
+
+
+        function update() {
+
+            const value = area.value.trim();
+
+            const words = value
+                ? value.split(/\s+/).length
+                : 0;
+
+            counter.textContent = words + " words";
+
+            button.disabled = !value;
+
+        }
+
+
+        area.addEventListener("input", () => {
+
+            confirm.checked = false;
+
+            button.textContent =
+                "Copy Feedback & Open Play Store";
+
+            button.style.background = "#6366f1";
+
+            status.textContent = "";
+
+            update();
+
+        });
+
+
+        confirm.addEventListener("change", update);
+
+
+        // COPY AND OPEN GOOGLE PLAY
+
+        button.addEventListener("click", async () => {
+
+            const value = area.value.trim();
+
+            if (!value) {
+
+                status.style.color = "#f87171";
+
+                status.textContent =
+                    "Feedback is empty.";
+
+                return;
+
+            }
+
+
+            if (!confirm.checked) {
+
+                status.style.color = "#fbbf24";
+
+                status.textContent =
+                    "Please confirm your actual testing experience.";
+
+                return;
+
+            }
+
+
+            button.disabled = true;
+
+            button.textContent = "Copying...";
+
+
+            let copied = false;
+
+            try {
+
+                copied = await copyFeedback(value);
+
+            } catch (error) {
+
+                copied = false;
+
+            }
+
+
+            if (copied) {
+
+                button.textContent =
+                    "Copied Successfully ✓";
+
+                button.style.background = "#16a34a";
+
+                status.style.color = "#34d399";
+
+                status.textContent =
+                    "Feedback copied. Opening Google Play...";
+
+
+                // Open Google Play in the same tab.
+                // This avoids popup blocking.
+
+                window.location.assign(playUrl);
+
+            } else {
+
+                button.disabled = false;
+
+                button.textContent =
+                    "Copy Feedback & Open Play Store";
+
+                status.style.color = "#f87171";
+
+                status.textContent =
+                    "Automatic copy failed. Please copy the selected text manually.";
+
+                area.focus();
+
+                area.select();
+
+            }
+
+        });
+
+
+        card.append(
+
+            title,
+
+            area,
+
+            counter,
+
+            label,
+
+            button,
+
+            status
+
+        );
+
+        root.appendChild(card);
+
+        update();
+
+    });
+
 });
 
 </script>
+
 </body>
 </html>
